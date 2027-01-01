@@ -1,0 +1,33 @@
+# Aman Kumar Yadav · Portfolio
+
+[Visit amanyadav.co.in](https://amanyadav.co.in)
+
+My portfolio brings together web and design projects, campus leadership, photography and GitHub activity. I built it with Next.js, React, TypeScript and CSS Modules, with help from OpenAI Codex.
+
+## Run locally
+
+Use Node.js 22.18 or later with npm. From the repository root, run
+
+```sh
+npm ci
+npm run dev
+```
+
+Open [localhost:3000](http://localhost:3000). Edit `profile.json` to update the bio, links, education and projects. The page layout starts in `app/page.tsx`. Section components and their styles live in `components/`, with shared styles in `styles/tokens.css`.
+
+## Optional feeds
+
+The API routes in `app/api/` read activity through server-side helpers in `lib/`. You can work on the interface without connecting personal accounts.
+
+- Set `GITHUB_ACTIVITY_DISABLED=true` in `.env.local` to turn off GitHub activity.
+- Photography uses `INSTAGRAM_ACCESS_TOKEN`. Leave it unset or set `INSTAGRAM_DISABLED=true` to disable the feed.
+- The music route returns no track when the Spotify owner connection is absent. Local Spotify credentials belong in `.private/` and stay out of Git.
+
+## Check a change
+
+```sh
+npm run typecheck
+npm run build
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the review checklist.
