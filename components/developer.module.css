@@ -1,0 +1,11 @@
+.avatar { display: block; position: relative; width: 100%; aspect-ratio: 1 }
+.avatar img { display: block; width: 100%; height: 100%; border-radius: 50% }
+.spark {
+  position: absolute; left: 61%; top: 47%; width: 12%;
+  animation: glint 5.5s ease-in-out infinite both;
+}
+@keyframes glint {
+  0%, 72%, 88%, 100% { opacity: 0; transform: scale(.4) }
+  79% { opacity: 1; transform: scale(1) }
+}
+@media (prefers-reduced-motion: reduce) { .spark { display: none } }

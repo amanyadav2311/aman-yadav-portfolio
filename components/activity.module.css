@@ -1,0 +1,203 @@
+.music {
+  min-height: 117px;
+  align-content: center;
+  padding: 18px var(--gutter);
+  border-top: 1px dashed var(--line);
+  background: linear-gradient(105deg, color-mix(in srgb, var(--tint) 52%, var(--paper)), var(--paper) 85%);
+}
+.profile, .play, .musicFallback, .song, .listening, .musicLinks,
+.summary, .caption, .legend { display: flex; align-items: center }
+.profile, .play {
+  width: fit-content;
+  font: var(--small);
+  font-weight: 550;
+  color: var(--ink);
+  text-decoration: none;
+  gap: var(--space-2);
+  min-height: 36px;
+}
+.profile svg:last-child { color: var(--muted) }
+.profile:hover, .profile:hover svg:last-child { color: var(--accent) }
+.musicFallback, .summary, .caption { justify-content: space-between; flex-wrap: wrap; gap: var(--space-2) }
+.music .profile svg:first-child { color: light-dark(#16191b,#1ed760) }
+.cassette { width: 90px; max-height: 44px }
+.music:has(.song) {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  gap: var(--space-4);
+  align-items: center;
+}
+.song { gap: var(--space-4) }
+.cover { display: grid; place-items: center; width: 76px; height: 76px; flex: none }
+.cover img { display: block; width: 100%; height: 100%; object-fit: contain }
+.metadata { min-width: 0; font: var(--small); color: var(--muted) }
+.metadata > span, .currentSong {
+  display: block;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.metadata strong {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  font: 400 1.875rem/1.15 var(--serif);
+  color: var(--ink);
+  letter-spacing: -.015em;
+  margin: 3px 0;
+}
+.metadata strong a { color: inherit; text-decoration: none }
+.metadata strong a:focus-visible { outline-offset: -2px }
+.metadata strong a:hover { color: var(--accent) }
+.listening { gap: 3px var(--space-2); font: var(--label); color: var(--ink); flex-wrap: wrap }
+.listening time { color: var(--muted) }
+.listening time::before { content: "·"; margin-right: 8px }
+.live, .current { display: flex; align-items: center; gap: var(--space-2) }
+.live { flex: none }
+.current {
+  grid-column: 1 / -1;
+  min-width: 0;
+  min-height: 36px;
+  border-top: 1px dashed var(--line);
+  padding-top: var(--space-3);
+  text-decoration: none;
+  color: var(--ink);
+  font: var(--small);
+  font-size: .8125rem;
+}
+.currentSong { font-weight: 600 }
+.currentSong span, .current svg { color: var(--muted); font-weight: 500 }
+.current svg { flex: none }
+.current:hover, .current:hover svg { color: var(--accent) }
+.equalizer { display: flex; align-items: end; height: 13px; gap: 2px }
+.equalizer i {
+  width: 3px; height: 100%; border-radius: 1px;
+  background: light-dark(#108644,#1ed760);
+  animation: bar .63s infinite ease-in-out alternate;
+  transform-origin: bottom;
+}
+.equalizer i:nth-child(2) { animation-delay: -.5s; height: 76% }
+.equalizer i:nth-child(3) { animation-delay: -.85s }
+.equalizer i:nth-child(4) { animation-delay: -.28s; height: 55% }
+@keyframes bar { from { transform: scaleY(.3) } to { transform: scaleY(1) } }
+.musicLinks { flex-direction: column; align-items: flex-end; gap: 4px }
+.play {
+  min-height: 40px;
+  background: var(--ink);
+  color: var(--paper);
+  padding-inline: 15px;
+  border-radius: var(--pill);
+  font-size: .8125rem;
+  gap: 6px;
+}
+.play:hover { background: var(--accent); color: var(--on-accent) }
+.musicLinks .profile { min-height: 28px; font-size: .8125rem; gap: 6px }
+.musicLinks .profile svg:first-child { width: 21px; height: 21px }
+
+.chart { min-width: 0 }
+.summary strong { font: 400 1.75rem/1.2 var(--serif); letter-spacing: -.015em }
+.summary > div { display: flex; align-items: baseline; gap: var(--space-3); flex-wrap: wrap }
+.summary > div span { font: var(--small); color: var(--muted) }
+.range {
+  display: flex;
+  padding: 3px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: var(--pill);
+}
+.range span {
+  display: grid;
+  place-items: center;
+  min-height: 32px;
+  padding-inline: 12px;
+  color: var(--muted);
+  font: var(--small);
+  font-size: .8125rem;
+  border-radius: var(--pill);
+  cursor: pointer;
+}
+.range input:checked + span {
+  color: var(--ink);
+  background: var(--paper);
+  box-shadow: var(--shadow), 0 0 0 1px var(--line);
+}
+.range label:hover span { color: var(--accent) }
+.range input:focus-visible + span { outline: 2px solid var(--ring); outline-offset: 2px }
+.dates, .months, .legend, .weekdays { font: var(--label); color: var(--muted) }
+.dates { margin-top: 4px }
+.calendar {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 8px;
+  margin: var(--space-4) 0;
+}
+.weekdays {
+  display: grid;
+  grid-template-rows: repeat(7, 1fr);
+  gap: 3px;
+  padding-top: 24px;
+  font-size: 11px;
+  line-height: 0;
+  align-items: center;
+}
+.weekdays span:nth-child(1) { grid-row: 2 }
+.weekdays span:nth-child(2) { grid-row: 4 }
+.weekdays span:nth-child(3) { grid-row: 6 }
+.scroller {
+  position: relative;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  padding: 4px;
+  margin: -4px;
+}
+.scroller[data-before]:not(:focus-within) { --left: transparent 0, black 26px }
+.scroller[data-after]:not(:focus-within) { --right: black calc(100% - 26px), transparent 100% }
+.scroller:is([data-before], [data-after]) {
+  mask-image: linear-gradient(to right, var(--left, black 0), var(--right, black 100%));
+}
+.weeks { min-width: 646px }
+.months, .days { display: grid; gap: 3px }
+.months { margin-bottom: 7px; font-size: 11px; line-height: 17px }
+.days button, .legend i { aspect-ratio: 1; border-radius: 2px }
+.chart[data-recent="true"] .weeks { min-width: 0 }
+.chart[data-recent="true"] .days button { height: clamp(18px, 3.5vw, 26px); aspect-ratio: auto }
+.chart [data-level="0"] { background: light-dark(#e9edf4,#252d3c) }
+.chart [data-level="1"] { background: light-dark(#bdd2ff,#354e8d) }
+.chart [data-level="2"] { background: light-dark(#799ff8,#4677dd) }
+.chart [data-level="3"] { background: light-dark(#3866f2,#70a8ff) }
+.chart [data-level="4"] { background: light-dark(#173cca,#b1dcff) }
+.days button:hover, .days button[aria-pressed="true"] { outline: 1px solid var(--muted); outline-offset: 1px }
+.days button:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; z-index: 1 }
+.caption { font: var(--small); font-size: .8125rem }
+.legend { gap: 4px; font-size: .6875rem }
+.legend i { width: 11px }
+.legend i:first-child { margin-left: 2px }
+.legend i:last-child { margin-right: 2px }
+@media (max-width: 35rem) {
+  .music { min-height: 164px }
+  .music:has(.song) { display: flex; flex-direction: column; align-items: stretch; gap: var(--space-3) }
+  .musicLinks { flex-direction: row; justify-content: space-between; align-items: center; flex-wrap: wrap }
+  .musicLinks .profile { font-size: .75rem; gap: 4px }
+  .play { padding-inline: 10px; font-size: .75rem }
+  .song { gap: var(--space-3) }
+  .musicFallback .cassette { width: 74px }
+  .metadata strong { font-size: 1.625rem }
+  .cover { width: 66px; height: 66px }
+  .summary strong { font-size: 1.5rem }
+  .summary > div { flex-direction: column; gap: 1px }
+  .summary > div span { font-size: .8125rem }
+  .range span { padding-inline: 8px; font-size: .75rem }
+  .caption { row-gap: var(--space-3) }
+  .weeks { min-width: 850px }
+}
+@media (pointer: coarse) {
+  .range span, .musicLinks .profile { min-height: 36px }
+}
+@media (forced-colors: active) {
+  .range input:checked + span { border: 2px solid Highlight }
+  .days button { border: 1px solid CanvasText }
+  .days button[data-level="0"] { opacity: .3 }
+}

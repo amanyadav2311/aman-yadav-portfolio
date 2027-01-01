@@ -1,0 +1,57 @@
+.frame {
+  max-inline-size: var(--frame);
+  margin-inline: auto;
+  background: var(--paper);
+  border-inline: 1px solid var(--line);
+  min-block-size: 100svh;
+}
+.section { min-inline-size: 0 }
+.band {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  padding: var(--space-2) var(--gutter);
+  min-block-size: 3.5rem;
+  background: color-mix(in srgb, var(--soft) 57%, var(--paper));
+  border-block: 1px dashed var(--line);
+}
+.band h2 {
+  display: flex; align-items: center; gap: 10px;
+  font: var(--title); letter-spacing: -.028em;
+}
+.band h2 span { font: var(--label); color: var(--accent); letter-spacing: 0 }
+.inside { padding: var(--space-5) var(--gutter) var(--space-6) }
+.button {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  font: var(--small); font-weight: 560; text-decoration: none;
+  min-block-size: var(--control);
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  padding-inline: var(--space-4);
+  transition: background var(--speed) var(--ease), color var(--speed) var(--ease);
+}
+.button svg { flex: none }
+.primary { background: var(--accent); color: var(--on-accent) }
+.primary:hover { background: color-mix(in srgb, var(--accent) 84%, var(--ink)) }
+.outline { background: var(--paper); color: var(--ink); border-color: var(--line); box-shadow: var(--shadow) }
+.outline:hover { background: var(--soft) }
+.quiet { color: var(--muted); min-block-size: 2.25rem; font-size: .8125rem; padding-inline: var(--space-2) }
+.quiet:hover { color: var(--accent); background: var(--tint) }
+.button:disabled { opacity: .55; cursor: not-allowed }
+.badge {
+  display: inline-block; color: var(--accent); background: var(--tint);
+  padding: var(--space-1) var(--space-2); border-radius: var(--radius-sm); font: var(--label);
+}
+.field { display: grid; gap: var(--space-2); font: var(--small); min-width: 0 }
+.field input {
+  background: var(--paper); font: var(--body); padding: var(--space-2) var(--space-3);
+  min-width: 0; width: 100%; border-radius: var(--radius-sm);
+  border: 1px solid color-mix(in srgb, var(--ink) 48%, var(--paper));
+}
+@media (max-width: 30rem) {
+  .inside { padding-block: var(--space-4) var(--space-5) }
+  .band h2 { gap: var(--space-2); font-size: 1.125rem }
+  .band h2 svg { width: 20px; height: 20px }
+}

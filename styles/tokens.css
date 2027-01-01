@@ -1,0 +1,49 @@
+/* Aman Kumar Yadav · M00. System preference is the default. */
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#fffefa, #151619);
+  --canvas: light-dark(#f6f5f0, #101113);
+  --soft: light-dark(#f6f5ef, #1d1e21);
+  --ink: light-dark(#1d1e20, #f5f3ee);
+  --muted: light-dark(#5c6065, #b4b5b9);
+  --line: light-dark(#e1dfd6, #34363b);
+  --dots: light-dark(#deddd6, #25272b);
+  --accent: light-dark(#2451ed, #8eabff);
+  --tint: light-dark(#e8eeff, #202f53);
+  --on-accent: light-dark(#ffffff, #101627);
+  --apricot: light-dark(#ff935d, #ffae76);
+  --ring: var(--accent);
+  --shadow: 0 1px 2px light-dark(#1a284617, #0005);
+
+  --sans: "DM Sans Variable", "Segoe UI", sans-serif;
+  --serif: "Instrument Serif", Georgia, serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --display: 400 clamp(3rem, 8vw, 4.5rem) / 1.04 var(--serif);
+  --title: 580 1.21875rem / 1.4 var(--sans);
+  --body: 400 1rem / 1.6 var(--sans);
+  --small: 500 0.875rem / 1.5 var(--sans);
+  --label: 400 0.75rem / 1.5 var(--mono);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --frame: 50rem;
+  --gutter: clamp(1.1875rem, 4.75vw, 2.25rem);
+  --radius-sm: 0.4rem;
+  --radius: 0.65rem;
+  --pill: 999px;
+  --control: 2.5rem;
+  --speed: 160ms;
+  --ease: cubic-bezier(0.2, 0.65, 0.3, 1);
+}
+
+:root[data-theme="light"] { color-scheme: light }
+:root[data-theme="dark"] { color-scheme: dark }
+@media (prefers-reduced-motion: reduce) {
+  :root { --speed: 0ms }
+}

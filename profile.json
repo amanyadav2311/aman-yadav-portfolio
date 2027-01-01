@@ -1,0 +1,84 @@
+{
+  "name": "Aman Kumar Yadav",
+  "handle": "amnydv231",
+  "location": "Delhi, India",
+  "timezone": "Asia/Kolkata",
+  "email": "amanydv2311@gmail.com",
+  "roles": ["Web Developer", "UI Designer", "Creative Developer", "Graphic Designer", "Design Lead"],
+  "intro": "I design interfaces and build websites in Delhi.",
+  "about": "I study computer science at SRM University. I like working on both sides of a website, from choosing the type and spacing to writing the code.",
+  "personal": "When I travel, I usually come back with more photos than I planned to take.",
+  "education": {
+    "institution": "SRM University",
+    "location": "Sonipat, Haryana",
+    "degree": "B.Tech in Computer Science and Engineering (Core)",
+    "url": "https://www.srmuniversity.ac.in/"
+  },
+  "experience": [
+    {
+      "organization": "TechSpace",
+      "url": "https://techspacesrmuniversity.vercel.app/",
+      "logo": "/techspace.png",
+      "role": "Design & Creative Lead",
+      "context": "Student tech society · SRM University",
+      "event": {
+        "name": "BuildLab ’26",
+        "description": "I helped design the hackathon graphics and winner announcements, and helped write updates for participants, mentors and organizers."
+      }
+    },
+    {
+      "organization": "FOSS Club",
+      "url": "https://www.fossclub.in/",
+      "logo": "/foss.png",
+      "role": "Design Lead",
+      "context": "Student tech club · SRM University",
+      "event": {
+        "name": "HackPrix 2026",
+        "date": "2026-09-26",
+        "description": "I helped organize a one-day hackathon where students built and presented prototypes. FOSS Club hosted it with GitHub and CoreIntern.",
+        "url": "https://www.srmuniversity.ac.in/event/hackprix-2026"
+      }
+    }
+  ],
+  "links": {
+    "github": "https://github.com/amanyadav2311",
+    "linkedin": "https://www.linkedin.com/in/aman-kumar-yadav-064b6338a/",
+    "instagram": "https://www.instagram.com/arclime231/",
+    "photography": "https://www.instagram.com/arclime_/",
+    "x": "https://x.com/arclime231",
+    "spotify": "https://open.spotify.com/user/31uktt55ip3g5yzf7cad53yujapm"
+  },
+  "spotifyMode": "now-or-last",
+  "disciplines": ["Web development", "UI design", "Graphic design", "Design leadership"],
+  "tools": [
+    { "group": "Frontend", "items": ["HTML", "CSS", "JavaScript", "React"] },
+    { "group": "Backend", "items": ["Node.js", "Express"] },
+    { "group": "Tools", "items": ["Git", "GitHub", "Vite"] }
+  ],
+  "projects": [
+    {
+      "id": "labos",
+      "title": "LabOS",
+      "summary": "Lab staff can schedule practicals and spot equipment shortages before class.",
+      "contribution": "I built the dashboard and API, then prepared the walkthrough and pitch for BuildLab ’26.",
+      "tools": ["React", "Node.js", "Express", "Vite"],
+      "image": "/projects/labos.png",
+      "imageAlt": "LabOS simulator showing a shortage of two hardware units for a scheduled practical.",
+      "liveUrl": "https://techspace-labos.vercel.app/",
+      "repoUrl": "https://github.com/amanyadav2311/Techspace-srmuh-LabOS"
+    },
+    {
+      "id": "annagati",
+      "title": "Annagati",
+      "summary": "Farmers can book a mandi visit, get a digital token and track their place in line.",
+      "contribution": "I worked on Team CodeBusters’ presentation for Smart India Hackathon 2026.",
+      "tools": ["React", "Node.js", "Express", "Supabase"],
+      "image": "/projects/annagati.png",
+      "imageAlt": "Annagati welcome page showing the steps from booking a visit to receiving payment.",
+      "liveUrl": "https://kisaan-setu-v3.vercel.app/",
+      "repoUrl": "https://github.com/amanyadav2311/KisaanSetu_V3"
+    }
+  ],
+  "resumeUrl": "/resume.pdf",
+  "availability": null
+}

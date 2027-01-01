@@ -1,0 +1,19 @@
+.picker {
+  display: flex; background: var(--soft); border: 1px solid var(--line);
+  border-radius: var(--pill); padding: 3px;
+}
+.picker span {
+  display: grid; place-items: center;
+  width: 2.125rem; height: 1.875rem; border-radius: var(--pill);
+  color: var(--muted); cursor: pointer;
+  transition: background var(--speed) var(--ease), color var(--speed) var(--ease);
+}
+.picker input:checked + span { background: var(--paper); box-shadow: var(--shadow), 0 0 0 1px var(--line); color: var(--ink) }
+.picker label:hover span { color: var(--accent) }
+.picker input:focus-visible + span { outline: 2px solid var(--ring); outline-offset: 2px }
+@media (pointer: coarse) {
+  .picker span { width: 2.5rem; height: 2.25rem }
+}
+@media (forced-colors: active) {
+  .picker input:checked + span { border: 2px solid Highlight }
+}

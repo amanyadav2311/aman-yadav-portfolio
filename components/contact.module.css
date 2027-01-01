@@ -1,0 +1,105 @@
+.invite { text-align: center; padding-top: clamp(12px, 2vw, 24px) }
+.invite > p:first-child {
+  font: 400 clamp(2.25rem, 10vw, 4rem)/1.12 var(--serif);
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+.invite em { color: var(--accent) }
+.resume, .resume a, .email, .email a, .credit, .credit a { display: flex; align-items: center }
+.resume {
+  border-radius: var(--pill);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.resume a {
+  min-height: 40px;
+  font: var(--small);
+  font-size: .8125rem;
+  font-weight: 550;
+  gap: 6px;
+  padding: 0 11px 0 14px;
+  text-decoration: none;
+  color: var(--ink);
+  border-radius: 22px 0 0 22px;
+}
+.resume span { font: var(--label); font-size: .6875rem; color: var(--muted) }
+.resume a[download] {
+  border-left: 1px solid var(--line);
+  padding: 0;
+  min-width: 42px;
+  justify-content: center;
+  border-radius: 0 22px 22px 0;
+}
+.resume a:hover { color: var(--accent); background: var(--tint) }
+.email {
+  justify-content: center;
+  gap: var(--space-2);
+  margin: var(--space-4) auto 0;
+}
+.email a, .credit a {
+  gap: 8px; min-height: 44px; text-decoration: none;
+  font-weight: 550; overflow-wrap: anywhere;
+}
+.email a { font-size: clamp(.875rem, 3.95vw, 1.125rem); color: var(--ink) }
+.email a:hover { color: var(--accent) }
+.credit a:hover { text-decoration: underline }
+.email svg { flex-shrink: 0 }
+.email button {
+  display: grid; place-items: center; width: 40px; height: 40px; position: relative;
+  border-radius: 50%; color: var(--muted); flex: none;
+  border: 1px solid var(--line);
+}
+.email button:hover { color: var(--accent); background: var(--tint) }
+.email button span {
+  position: absolute; top: 100%; background: var(--ink); color: var(--paper); font: var(--label);
+  border-radius: var(--radius-sm); padding: 4px 8px;
+}
+.hint { margin-block: 12px; font: var(--small); color: var(--muted) }
+.field {
+  width: min(100%, 19rem); padding: 10px; text-align: center;
+  background: var(--soft); border: 1px solid var(--line); border-radius: var(--radius-sm);
+}
+.footer { overflow: hidden }
+.footer > svg {
+  width: 100%; height: auto; display: block;
+  --haze: light-dark(#9cb8ff,#273965);
+  --skyline: light-dark(#6085e7,#3b57a3);
+  --stone: light-dark(#2451bd,#6486e5);
+  --light: light-dark(#4b77de,#8caaff);
+  --shadow-side: light-dark(#15316e,#1e3173);
+  --sun: light-dark(#ffae76,#ffaf75);
+  --orb: light-dark(#ffae76,#ffecb8);
+  --stars: light-dark(transparent,#b6ccff);
+  --night: light-dark(#102449,#0a1024);
+}
+.train {
+  transform: translateX(104px);
+  animation: crossing 18s linear -6s infinite;
+}
+@keyframes crossing {
+  from { transform: translateX(-112px) }
+  87%, to { transform: translateX(324px) }
+}
+.credit a:focus-visible { outline-color: white; outline-offset: 0 }
+.credit {
+  justify-content: space-between; gap: 8px; flex-wrap: wrap;
+  color: #dae5ff; background: light-dark(#102449,#0a1024);
+  padding: 4px var(--gutter) 10px; font: var(--small); font-size: .8125rem;
+}
+.credit a { color: white }
+@media (max-width: 35rem) {
+  .footer > svg { width: 138%; max-inline-size: none; margin-left: -19% }
+  .invite { padding-top: var(--space-4) }
+  .credit { font-size: .75rem }
+  .email { gap: 5px }
+  .email button span { right: 0 }
+}
+@media (max-width: 23rem) {
+  .resume span { display:none }
+  .email a { gap: 5px }
+}
+@media (pointer:coarse) {
+  .resume a, .email button { min-height: 44px }
+  .resume a[download], .email button { min-width: 44px }
+}

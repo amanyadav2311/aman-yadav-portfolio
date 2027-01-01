@@ -1,0 +1,164 @@
+.account, .invite, .grid a, .details a {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 36px;
+  font: var(--small);
+  font-weight: 550;
+  color: var(--ink);
+  text-decoration: none;
+}
+.account svg:last-child, .handle svg:last-child, .grid a { color: var(--muted) }
+.account:hover, .account:hover svg, .invite:hover strong, .invite:hover .handle,
+.grid a:hover, .details a:hover { color: var(--accent) }
+
+.invite {
+  justify-content: space-between;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.handle { display: inline-flex; align-items: center; gap: 7px; font: var(--small) }
+.prints {
+  position: relative;
+  display: block;
+  flex: none;
+  width: clamp(110px, 30vw, 214px);
+  aspect-ratio: 1.9;
+}
+.prints svg:not(:last-child) {
+  position: absolute;
+  width: 49%;
+  background: #fffcf4;
+  padding: 3% 3% 9%;
+  border: 1px solid #11162d1a;
+  box-shadow: 0 3px 7px #08153124;
+  transition: transform 250ms var(--ease);
+}
+.prints svg:first-child { left: 7%; transform: rotate(-10deg) }
+.prints svg:nth-child(2) { right: 4%; transform: rotate(9deg) }
+.prints svg:last-child { position: absolute; left: -7%; bottom: -8%; width: 46%; height: auto }
+.invite:is(:hover,:focus-visible) .prints svg:first-child { transform: translateX(-6%) rotate(-14deg) }
+.invite:is(:hover,:focus-visible) .prints svg:nth-child(2) { transform: translateX(5%) rotate(12deg) }
+.invite strong {
+  display: block;
+  color: var(--ink);
+  font: 400 1.875rem/1.15 var(--serif);
+  margin-bottom: var(--space-2);
+  text-wrap: balance;
+  letter-spacing: -.02em;
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3) var(--space-4);
+}
+.grid:has(figure:nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+.grid figure:only-child { grid-column: 1 / -1 }
+.grid button {
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--soft);
+}
+.grid button:enabled { cursor: zoom-in }
+.grid img { width: 100%; height: 100%; object-fit: cover }
+.grid figure:only-child button { aspect-ratio: 16 / 9 }
+.grid a {
+  font: var(--label);
+  width: fit-content;
+  gap: 5px;
+}
+.expand {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  color: #fff;
+  background: #0b132ab8;
+  border-radius: var(--radius-sm);
+}
+@media (hover: hover) {
+  .expand { opacity: 0; transition: opacity var(--speed) var(--ease) }
+  .grid button:is(:hover, :focus-visible) .expand { opacity: 1 }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .grid img { transition: transform 280ms var(--ease) }
+  .grid button:hover img { transform: scale(1.035) }
+}
+
+.viewer {
+  width: min(94vw, 960px);
+  max-width: none;
+  max-height: 94dvh;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--ink);
+  background: var(--paper);
+  overscroll-behavior: contain;
+}
+.viewer::backdrop { background: #080f2399; backdrop-filter: blur(6px) }
+.controls, .details {
+  display: flex;
+  align-items: center;
+  font: var(--label);
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-2) var(--space-1) var(--space-4);
+}
+.controls span { margin-right: auto }
+.controls button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+}
+.controls button:first-of-type:not(:last-child) svg { transform: rotate(-90deg) }
+.controls button:nth-of-type(2):not(:last-child) svg { transform: rotate(90deg) }
+.controls button:hover { background: var(--tint); color: var(--accent) }
+.viewer :focus-visible { outline-offset: -2px }
+.stage { background: #0a0e17; touch-action: pan-y pinch-zoom }
+.stage img { width: 100%; height: min(72dvh, 680px, 94dvh - 114px); object-fit: contain }
+.stage:has(+ .strip) img { height: min(70dvh, 680px, 94dvh - 180px) }
+.strip {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-1);
+  padding: 10px;
+}
+.strip button { width: min(44px, 13vw); aspect-ratio: 1; padding: 3px; border-radius: 5px }
+.strip button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--accent) }
+.strip button:focus-visible { outline-offset: 0; outline-color: var(--ink) }
+.strip img { width: 100%; height: 100%; object-fit: cover; border-radius: 3px }
+@media (max-height: 400px) {
+  .strip { display: none }
+  .stage:has(+ .strip) img { height: calc(94dvh - 114px) }
+}
+.details {
+  justify-content: space-between;
+  color: var(--muted);
+  padding-inline: var(--space-4);
+  flex-wrap: wrap;
+}
+.details a { min-height: 44px; gap: var(--space-1) }
+
+@media (max-width: 35rem) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-1) var(--space-3) }
+  .grid a { font-size: .6875rem }
+  .account { font-size: .8125rem; gap: 5px }
+  .invite strong { font-size: 1.55rem }
+  .invite { padding-block: var(--space-2) }
+  .details, .controls { padding-inline: 10px }
+  .details a { font-size: .8125rem }
+}
+@media (pointer: coarse) {
+  .grid a, .account { min-height: 44px }
+}

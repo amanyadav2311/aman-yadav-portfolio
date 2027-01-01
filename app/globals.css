@@ -1,0 +1,30 @@
+@import "../styles/tokens.css";
+
+*,
+*::after,
+*::before { box-sizing: border-box }
+html { scroll-padding-block: var(--space-4); -webkit-text-size-adjust: 100% }
+html:has(dialog[open]) { overflow: hidden }
+body, h1, h2, h3, p, figure, fieldset { margin: 0 }
+body {
+  color: var(--ink);
+  font: var(--body);
+  background: radial-gradient(var(--dots) .85px, transparent 1px) center top / 14px 14px var(--canvas);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-underline-offset: .22em }
+button, input, textarea, select { color: inherit; font: inherit }
+button, fieldset { padding: 0; border: 0; background: none }
+button, a { touch-action: manipulation }
+button:enabled { cursor: pointer }
+img, svg { display: block; max-inline-size: 100% }
+::selection { background: var(--accent); color: var(--on-accent) }
+:focus-visible { outline: 2px solid var(--ring); outline-offset: 4px }
+.skip:not(:focus), .visually-hidden {
+  position: absolute; inline-size: 1px; block-size: 1px; clip-path: inset(50%);
+  white-space: nowrap; overflow: hidden;
+}
+.skip:focus { position: fixed; inset: 1rem auto auto 1rem; padding: 8px 16px; background: var(--paper); z-index: 10 }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; scroll-behavior: auto !important; transition: none !important }
+}

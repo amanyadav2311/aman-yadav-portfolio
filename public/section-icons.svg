@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="leadership" viewBox="0 0 20 20">
+    <path fill="#101c44" d="M3 2h9v2h6v10h-8v-2H5v6H3zM1 17h7v2H1z"/>
+    <path fill="#ff8749" d="M5 4h6v2h5v6h-5v-2H5z"/>
+    <path fill="#ffcf7d" d="M5 4h6v2H5zm6 2h5v2h-5z"/>
+    <path fill="#d84232" d="M10 7h2v4h-2z"/>
+    <path fill="#5588ff" d="M2 1h4v3H2zm1 12h1v4H3z"/>
+  </symbol>
+  <symbol id="education" viewBox="0 0 20 20">
+    <path fill="#101c44" d="M1 6h3V5h2V4h2V3h4v1h2v1h2v1h3v4h-3v5h-2v1h-2v1H8v-1H6v-1H4v-5H1z"/>
+    <path fill="#4676fc" d="M3 7h3V6h2V5h4v1h2v1h3v1h-3v1h-2v1H8V9H6V8H3zm3 4h2v1h4v-1h2v3h-2v1H8v-1H6z"/>
+    <path fill="#9fc7ff" d="M3 7h3V6h2V5h4v1H8v1H6v1H3z"/>
+    <path fill="#ffad4a" d="M9 7h5v1h3v1h1v5h1v3h-3v-3h1v-4h-1V9h-3V8H9z"/>
+  </symbol>
+  <symbol id="projects" viewBox="0 0 20 20">
+    <path fill="#422626" d="M1 3h8v2h9v3h1v7h-1v2H2v-1H1z"/>
+    <path fill="#ee8731" d="M2 4h6v2h9v9H2z"/>
+    <path fill="#fff0ce" d="M4 7h12v3H4z"/>
+    <path fill="#ffc45b" d="M2 9h16v6h-1v1H3v-1H2z"/>
+    <path fill="#ffe89d" d="M2 9h16v1H3v4H2z"/>
+    <path fill="#db712c" d="M12 13h4v1h-4z"/>
+  </symbol>
+  <symbol id="stack" viewBox="0 0 20 20">
+    <path fill="#172247" d="M1 5h3V4h2V3h2V2h4v1h2v1h2v1h3v10h-3v1h-2v1h-2v1H8v-1H6v-1H4v-1H1z"/>
+    <path fill="#7da8ff" d="M3 6h3V5h2V4h4v1h2v1h3v1h-3v1h-2v1H8V8H6V7H3z"/>
+    <path fill="#4873ff" d="M3 9h3v1h2v1h4v-1h2V9h3v2h-3v1h-2v1H8v-1H6v-1H3z"/>
+    <path fill="#9e8aff" d="M3 13h3v1h2v1h4v-1h2v-1h3v1h-3v1h-2v1H8v-1H6v-1H3z"/>
+    <path fill="#dbedff" d="M5 6h2V5h2v1H7v1H5z"/>
+  </symbol>
+  <symbol id="activity" viewBox="0 0 20 20">
+    <path fill="#136745" d="M1 8h5v10H1zm7-6h5v16H8zm7 9h4v7h-4z"/>
+    <path fill="#40c684" d="M2 9h3v7H2zm7-6h3v13H9zm7 9h2v4h-2z"/>
+    <path fill="#b0f1b0" d="M2 9h3v2H2zm7-6h3v2H9zm7 9h2v2h-2z"/>
+  </symbol>
+  <symbol id="gallery" viewBox="0 0 20 20">
+    <path fill="#141e38" d="M1 5h2V3h3v2h2V2h7v3h4v12H1z"/>
+    <path fill="#5989ff" d="M2 6h16v10H2zm7-3h5v2H9z"/>
+    <path fill="#b6d4ff" d="M2 6h16v2H2zm0 9h16v1H2z"/>
+    <path fill="#141e38" d="M8 7h6v1h1v1h1v4h-1v1h-1v1H8v-1H7v-1H6V9h1V8h1z"/>
+    <path fill="#497dff" d="M9 9h4v1h1v2h-1v1H9v-1H8v-2h1z"/>
+    <path fill="white" d="M9 9h2v2H9z"/>
+    <path fill="#ff9956" d="M3 6h3v2H3z"/>
+  </symbol>
+  <symbol id="contact" viewBox="0 0 20 20">
+    <path fill="#182952" d="M1 4h18v13H1z"/>
+    <path fill="#81baff" d="M2 5h16v11H2z"/>
+    <path fill="#386aff" d="M2 14h2v-2h2v-2h8v2h2v2h2v2H2z"/>
+    <path fill="#182952" d="M2 5h16v2h-2v2h-2v2h-2v2H8v-2H6V9H4V7H2z"/>
+    <path fill="#ebf4ff" d="M2 5h16v1h-2v1h-2v2h-2v2H8V9H6V7H4V6H2z"/>
+    <path fill="#ff914d" d="M14 1h4v1h1v4h-1v1h-4V6h-1V2h1z"/>
+  </symbol>
+</svg>

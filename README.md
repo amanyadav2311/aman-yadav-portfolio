@@ -21,7 +21,9 @@ The API routes in `app/api/` read activity through server-side helpers in `lib/`
 
 - Set `GITHUB_ACTIVITY_DISABLED=true` in `.env.local` to turn off GitHub activity.
 - Photography uses `INSTAGRAM_ACCESS_TOKEN`. Leave it unset or set `INSTAGRAM_DISABLED=true` to disable the feed.
-- The music route returns no track when the Spotify owner connection is absent. Local Spotify credentials belong in `.private/` and stay out of Git.
+- Set `SPOTIFY_DISABLED=true` to disable music. The server reads `SPOTIFY_CLIENT_ID` and `SPOTIFY_REFRESH_TOKEN`, plus `SPOTIFY_CLIENT_SECRET` if required. Without these, it checks for a local owner connection in `.private/`. With no connection, the music route returns no track.
+
+Keep all tokens and secrets in local environment settings or your hosting provider’s secret store. The repository excludes `.env.local` and `.private/`.
 
 ## Check a change
 

@@ -1,0 +1,80 @@
+.picker {
+  display: flex;
+  padding: 3px;
+  border-radius: var(--pill);
+  background: var(--soft);
+  border: 1px solid var(--line);
+}
+.picker span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font: var(--small);
+  font-size: .8125rem;
+  color: var(--muted);
+  border-radius: var(--pill);
+  cursor: pointer;
+  min-height: 30px;
+  padding-inline: 12px;
+}
+.picker input:checked + span {
+  background: var(--paper);
+  box-shadow: var(--shadow), 0 0 0 1px var(--line);
+  color: var(--ink);
+}
+.picker label:hover span { color: var(--accent) }
+.picker input:focus-visible + span { outline: 2px solid var(--ring); outline-offset: 2px }
+.campus h3 { font: 400 1.75rem/1.12 var(--serif); letter-spacing: -.015em; margin: 0 }
+.campus p { font: var(--small); color: var(--muted); font-weight: 450; margin-top: 5px; text-wrap: pretty }
+.campus a, .event, .location { display: inline-flex; align-items: center; gap: 7px }
+.campus a { text-decoration: none; color: var(--ink) }
+.campus a svg { color: var(--muted); flex: none; transition: transform var(--speed) var(--ease) }
+.campus a:hover, .campus a:hover svg { color: var(--accent) }
+.campus a:hover svg { transform: translate(2px,-2px) }
+.clubs { padding: 0; margin: 0; list-style: none }
+.clubs li {
+  display: grid;
+  align-items: center;
+  grid-template-columns: auto 1fr auto;
+  column-gap: var(--space-4);
+}
+.clubs li + li {
+  border-top: 1px dashed var(--line);
+  margin-top: 20px;
+  padding-top: 20px;
+}
+.logo { background: #080a0c; border-radius: var(--radius); object-fit: contain; border: 1px solid var(--line) }
+.event { gap: var(--space-2); font: var(--small); font-size: .8125rem; min-height: 32px }
+.event a { min-height: inherit }
+.event > svg { width: 22px; height: 22px; flex: none }
+.story {
+  grid-column: 2 / -1;
+  margin-top: var(--space-3);
+  padding-left: var(--space-4);
+  border-left: 2px solid color-mix(in srgb, var(--accent) 40%, var(--paper));
+  max-width: 58ch;
+}
+.story p { margin: 0; line-height: 1.65 }
+.story time { display: block; margin-bottom: 5px; color: var(--accent); font: var(--label) }
+.campus:has(.picker input[value="list"]:checked) .story { display: none }
+.education { position: relative; display: flex; gap: var(--space-4); align-items: center; justify-content: space-between }
+.education > svg { width: min(38%, 258px); flex: none; margin-block: -12px }
+.location { font: var(--label); color: var(--muted); margin-top: var(--space-3) }
+@media (max-width: 39rem) {
+  .clubs li { grid-template-columns: auto 1fr; column-gap: var(--space-3) }
+  .event { grid-column: 2; margin-top: 3px }
+  .logo { width: 48px; height: 48px; align-self: start; margin-top: 3px }
+  .campus h3 { font-size: 1.625rem }
+  .story { grid-column: 1 / -1; margin-top: 6px }
+  .education { flex-direction: column; align-items: start }
+  .education > svg { width: min(100%, 260px); align-self: center; margin: 0 0 -8px }
+}
+@media (max-width: 26rem) {
+  .picker span { padding-inline: 9px; font-size: .75rem }
+  .picker svg { display: none }
+}
+@media (pointer: coarse) { .picker span { min-height: 36px } }
+@media (forced-colors: active) {
+  .picker input:checked + span { border: 2px solid Highlight }
+}
