@@ -1,6 +1,8 @@
 # Aman Kumar Yadav · Portfolio
 
-[Visit amanyadav.co.in](https://amanyadav.co.in)
+**[Live website · amanyadav.co.in](https://amanyadav.co.in)**  ·  [Download source ZIP](https://github.com/amanyadav2311/aman-yadav-portfolio/archive/refs/heads/main.zip)
+
+The website is public. The ZIP contains the latest files from `main` and requires access to this private repository.
 
 My portfolio brings together web and design projects, campus leadership, photography and GitHub activity. I built it with Next.js, React, TypeScript and CSS Modules, with help from OpenAI Codex.
 
